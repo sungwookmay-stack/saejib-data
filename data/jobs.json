@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "generated_at": "2026-12-21 01:48 KST",
+  "generated_at": "2026-12-21 01:57 KST",
   "sources": [
     "청약홈",
     "GH 경기주택도시공사",
@@ -50,7 +50,7 @@
       "count": 5
     },
     "GH 임대주택": {
-      "status": "ok",
+      "status": "partial",
       "count": 10
     },
     "GH 매입임대": {
@@ -36208,7 +36208,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(대구테크노폴리스4단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061191&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061191",
       "notice_deadline": "2026-10-29",
@@ -36402,7 +36402,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-48d211e134e7080",
@@ -36416,7 +36417,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "갈매중앙로25 (갈매6단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061190&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061190",
       "notice_deadline": "2026-11-04",
@@ -36442,7 +36443,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-0682e6e6057a927",
@@ -36738,7 +36740,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-93c05558dc0e3e9",
@@ -36752,7 +36755,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "",
+      "address": "시흥하중 A1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061165&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061165",
       "notice_deadline": "2026-11-03",
@@ -36806,7 +36809,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-c95bd81e0afce17",
@@ -37050,7 +37054,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-d61fdf789c42793",
@@ -37206,7 +37211,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(선암동,선운리버프라임)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061188&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061188",
       "notice_deadline": "2026-11-11",
@@ -37288,7 +37293,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-22be6343d1e35c0",
@@ -39838,7 +39844,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(송정동,송정하우스디)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061193&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061193",
       "notice_deadline": "2026-11-18",
@@ -39878,7 +39884,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-3d5dec3e7c7b7c0",
@@ -39956,7 +39963,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-6d807c2d825acad",
@@ -40094,7 +40102,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-ea7373f21ff44fc",
@@ -40134,7 +40143,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-88367af3386291d",
@@ -40148,7 +40158,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "인천가정2  공동지구내 B2블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061198&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061198",
       "notice_deadline": "2026-11-10",
@@ -40202,7 +40212,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-4219372fb394ccb",
@@ -40514,7 +40525,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "",
+      "address": "장항동 일원 고양장항 공공주택지구내 A-4블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061199&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061199",
       "notice_deadline": "2026-11-13",
@@ -40596,7 +40607,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-ec98f4388080819",
@@ -40610,7 +40622,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "875",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061200&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061200",
       "notice_deadline": "2026-11-13",
@@ -40650,7 +40662,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-8f5666f5c32153e",
@@ -40664,7 +40677,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "안산신길2 B-1",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061205&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061205",
       "notice_deadline": "2026-11-18",
@@ -40788,7 +40801,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-a0a71f608bba332",
@@ -40946,7 +40960,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-8584222c7af6a2a",
@@ -41532,7 +41547,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(아양동,서희스타힐스 NHF)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061201",
       "notice_deadline": "2026-11-16",
@@ -41726,7 +41741,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-f424b05148f9049",
@@ -41740,7 +41756,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(아양동,서희스타힐스 NHF)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061206",
       "notice_deadline": "2026-11-16",
@@ -41934,7 +41950,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-156be8088b8a714",
@@ -42002,7 +42019,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "",
+      "address": "시흥거모A-6BL",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061204&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061204",
       "notice_deadline": "2026-11-27",
@@ -42070,7 +42087,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-45a2df8b24b4898",
@@ -42631,7 +42649,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "(무실동)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061207&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061207",
       "notice_deadline": "2026-11-27",
@@ -42671,7 +42689,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-d5bdd73c26a392b",
@@ -43608,7 +43627,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "일원 의정부우정 공공주택지구 A-1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061211",
       "notice_deadline": "2026-12-10",
@@ -43634,7 +43653,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-fb652b791d6effa",
@@ -45240,7 +45260,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-79db3e722c8b9d7",
@@ -47818,7 +47839,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(목동동,산내마을2단지센트럴리움)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061210",
       "notice_deadline": "2026-11-26",
@@ -47928,7 +47949,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-5076787585cee03",
@@ -47942,7 +47964,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "별하람마을 3단지 서희스타힐스NHF(와동동)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061212",
       "notice_deadline": "2026-11-26",
@@ -48010,7 +48032,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-1f8a361197be7be",
@@ -48024,7 +48047,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "수영리, 동화리 일원 화성봉담2 공공주택지구내 S-1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
       "notice_id": "0000061209",
       "notice_deadline": "2026-12-03",
@@ -48078,7 +48101,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-8be0ecf80c52165",
@@ -49320,7 +49344,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(충북혁신도시센텀클래스)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061214&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
       "notice_id": "0000061214",
       "notice_deadline": "2026-12-07",
@@ -49346,7 +49370,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList02"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-29c0bfdba472ff4",
@@ -50316,7 +50341,8 @@
         "spl_inf_tp_cd": "135",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "schedule_cached": true
     },
     {
       "id": "LH-860c494831ab048",
@@ -50561,7 +50587,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-640fcdc71027141",
@@ -51127,7 +51154,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "(병점동) 병점복합타운 주복1BL",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061217",
       "notice_deadline": "2026-12-10",
@@ -51265,7 +51292,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-81f6910e839054f",
@@ -51305,7 +51333,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-8c68fc1cac40e33",
@@ -51736,7 +51765,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-df8a46266250557",
@@ -51790,7 +51820,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "SH-a6ceb231521357e",
@@ -51821,7 +51852,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "14-3 울산태화강변 공공주택지구 A-2블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061223&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061223",
       "notice_deadline": "2026-12-16",
@@ -51861,7 +51892,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-342161b5bc10ef6",
@@ -51885,7 +51917,8 @@
         "spl_inf_tp_cd": "050",
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-3e73a25bffd3308",
@@ -51925,7 +51958,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-4d7c3f3013a1369",
@@ -51949,7 +51983,8 @@
         "spl_inf_tp_cd": "134",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-d0125de5a3370f3",
@@ -51973,7 +52008,8 @@
         "spl_inf_tp_cd": "132",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-4c2fe48f140ec03",
@@ -51997,7 +52033,8 @@
         "spl_inf_tp_cd": "132",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-674d468224fd2d5",
@@ -52021,7 +52058,8 @@
         "spl_inf_tp_cd": "131",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-830e3eb68996ee8",
@@ -52046,6 +52084,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "48"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "31AS",
@@ -52129,7 +52168,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-8447ff88f40d02b",
@@ -52153,7 +52193,8 @@
         "spl_inf_tp_cd": "133",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "36"
-      }
+      },
+      "schedule_cached": true
     },
     {
       "id": "LH-9c49fc40e35bf06",
@@ -52178,6 +52219,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "39",
@@ -52278,7 +52320,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-2579751b6790adc",
@@ -52292,7 +52335,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061222",
       "notice_deadline": "2026-12-18",
@@ -52360,7 +52403,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-7c0910a881e7cdc",
@@ -52374,7 +52418,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "536번지 일원 의정부법조타운 공공주택지구내 S3블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061221",
       "notice_deadline": "2026-12-18",
@@ -52442,7 +52486,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-dee871f52707697",
@@ -52551,7 +52596,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-f3f3d4b70e1ffff",
@@ -52576,6 +52622,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "16 대학생/청년",
@@ -52848,6 +52895,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "16평(503동)",
@@ -52901,7 +52949,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "schedule_cached": true
     },
     {
       "id": "LH-4c9c30e2168a82e",
@@ -53045,7 +53094,8 @@
         "spl_inf_tp_cd": "131",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "schedule_cached": true
     },
     {
       "id": "LH-b1e284285550824",
@@ -53069,7 +53119,8 @@
         "spl_inf_tp_cd": "134",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "schedule_cached": true
     },
     {
       "id": "LH-8825c64bc8031a1",
@@ -53093,7 +53144,8 @@
         "spl_inf_tp_cd": "131",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "schedule_cached": true
     },
     {
       "id": "LH-29965bd0b45b537",
@@ -53118,6 +53170,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "16 대학생/청년",
@@ -53412,7 +53465,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "화성동탄2 C-27블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061218",
       "notice_deadline": "2026-12-17",
@@ -53438,7 +53491,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-98cf512c118f1f4",
@@ -53672,7 +53726,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-8b0d9f95525cf7d",
@@ -53686,7 +53741,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "시흥거모지구 내 A-10블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061220",
       "notice_deadline": "2027-01-05",
@@ -53822,7 +53877,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061233",
       "notice_deadline": "2026-12-18",
@@ -53890,7 +53945,8 @@
           "price_basis": "LH 공급정보 제공금액 (원문 확인)",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-edb7247170e84e9",
@@ -54119,7 +54175,8 @@
         "spl_inf_tp_cd": "132",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-dfa7bc4bc09d1d8",
@@ -54144,7 +54201,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "schedule_cached": true
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-9cb7f58a8337d59",
@@ -54169,7 +54226,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "schedule_cached": true
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-862ef4d9f1bae9f",
@@ -54194,6 +54251,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "21A(대학생, 청년)",
@@ -54377,7 +54435,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-361a1586fdf3fe4",
@@ -54443,7 +54502,6 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
-      "schedule_cached": true,
       "models": [
         {
           "model_no": "21형(창업(주거약자용))",
@@ -54459,7 +54517,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-1b83bd6a7c29a48",
@@ -54484,6 +54543,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "26형(주거급여수급자)",
@@ -54608,6 +54668,7 @@
         "upp_ais_tp_cd": "39",
         "ais_tp_cd": "42"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "55A 신혼부부(주거약자)",
@@ -54718,6 +54779,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "26형 고령자(주거약자용)",
@@ -54786,6 +54848,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "21(청년)",
@@ -54801,7 +54864,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-a50cefd4008ddc0",
@@ -54826,7 +54890,6 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
-      "schedule_cached": true,
       "models": [
         {
           "model_no": "16(대학생계층,청년계층)",
@@ -54856,7 +54919,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-ffd4f591ed33209",
@@ -54906,6 +54970,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "11"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "74형",
@@ -54949,7 +55014,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-9874ef77d50aa7b",
@@ -54989,7 +55055,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-848ee3c31ff2c06",
@@ -55014,6 +55081,7 @@
         "upp_ais_tp_cd": "39",
         "ais_tp_cd": "42"
       },
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "46A",
@@ -55085,7 +55153,8 @@
           "price_basis": "",
           "lh_supply_table": "dsList01"
         }
-      ]
+      ],
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-ae897c46afb1ea1",
@@ -55109,7 +55178,9 @@
         "spl_inf_tp_cd": "134",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "schedule_cached": true,
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-6407a757055738f",
@@ -55133,7 +55204,8 @@
         "spl_inf_tp_cd": "132",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-a2e86c1a896c405",
@@ -55157,7 +55229,9 @@
         "spl_inf_tp_cd": "132",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "schedule_cached": true,
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-de1586238a1d1fd",
@@ -55181,7 +55255,8 @@
         "spl_inf_tp_cd": "131",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-9d2a65af14c5e67",
@@ -55235,7 +55310,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "수원당수지구 내 B-3블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061235",
       "notice_deadline": "2026-12-30",
@@ -55313,7 +55388,9 @@
         "spl_inf_tp_cd": "063",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
-      }
+      },
+      "schedule_cached": true,
+      "lh_detail_attempted_at": "2026-12-21 01:57 KST"
     },
     {
       "id": "LH-5f1b25776bed7a8",
@@ -55370,17 +55447,17 @@
     "lh_supply_and_detail": "LH 분양임대공고별 공급·상세",
     "lh_api_coverage": {
       "total_notices": 252,
-      "attempted": 48,
-      "skipped": 46,
+      "attempted": 60,
+      "skipped": 33,
       "stop_reason": "time_limit",
-      "archived_unchanged": 158,
+      "archived_unchanged": 159,
       "missing_identifiers": 0,
-      "any_api_success": 30,
-      "both_api_success": 23,
-      "with_sale_prices": 2,
-      "with_deposits": 0,
-      "with_monthly_rent": 0,
-      "with_subscription_dates": 26
+      "any_api_success": 49,
+      "both_api_success": 31,
+      "with_sale_prices": 13,
+      "with_deposits": 7,
+      "with_monthly_rent": 7,
+      "with_subscription_dates": 16
     }
   }
 }
