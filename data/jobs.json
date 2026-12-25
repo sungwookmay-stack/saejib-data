@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "generated_at": "2026-12-24 21:09 KST",
+  "generated_at": "2026-12-25 11:52 KST",
   "sources": [
     "청약홈",
     "GH 경기주택도시공사",
@@ -11,11 +11,11 @@
   "sources_status": {
     "청약홈 APT": {
       "status": "ok",
-      "count": 161
+      "count": 163
     },
     "청약홈 무순위": {
       "status": "ok",
-      "count": 153
+      "count": 154
     },
     "청약홈 임의공급": {
       "status": "ok",
@@ -23,7 +23,7 @@
     },
     "청약홈 오피스텔": {
       "status": "ok",
-      "count": 34
+      "count": 35
     },
     "청약홈 공공지원 임대": {
       "status": "ok",
@@ -51,7 +51,7 @@
     },
     "GH 임대주택": {
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     "GH 매입임대": {
       "status": "ok",
@@ -66,7 +66,7 @@
       "count": 3
     }
   },
-  "total": 939,
+  "total": 942,
   "jobs": [
     {
       "id": "AH-1d8becd97ad2ffd",
@@ -3059,22 +3059,6 @@
       "address": "경기도 오산시 내삼미동 288번지 일원",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940164&pblancNo=2026940164",
       "notice_id": "2026940164"
-    },
-    {
-      "id": "AH-bead35cc4a3354f",
-      "name": "아산테크노밸리 더원 7차 (Ab4BL)",
-      "region": "충남",
-      "type": "일반분양",
-      "subtype": "민영",
-      "posted": "2026-07-27",
-      "start": "2026-08-03",
-      "end": "2026-08-05",
-      "winner": "2026-08-11",
-      "source": "청약홈",
-      "source_tag": "apply:apt",
-      "address": "충청남도 아산시 둔포면 아산테크노밸리 Ab4BL (아산시 둔포면 석곡리 1818번지 일원)",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000295&pblancNo=2026000295",
-      "notice_id": "2026000295"
     },
     {
       "id": "AH-03b61313c8cc8fa",
@@ -10225,23 +10209,6 @@
           "rate_text": "1.00"
         }
       ]
-    },
-    {
-      "id": "GH-07696dcfea3507c",
-      "notice_id": "843",
-      "region": "경기",
-      "name": "안성공도 참아름 2단지 국민임대주택 예비입주자 모집공고",
-      "type": "임대",
-      "subtype": "국민임대",
-      "source": "GH 경기주택도시공사",
-      "source_tag": "gh:rent",
-      "posted": "2026-11-09",
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "winner": "2027-04-16",
-      "address": "",
-      "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=843&pbancKndCd=01",
-      "notice_deadline": "2026-11-24"
     },
     {
       "id": "AH-4662afa9de81889",
@@ -18952,6 +18919,24 @@
           "rate_text": "-"
         },
         {
+          "model_no": "01",
+          "house_type": "015.9900",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 1,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "01",
+          "house_type": "015.9900",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 1,
+          "rate_text": "-"
+        },
+        {
           "model_no": "02",
           "house_type": "059.9900",
           "rank": "1",
@@ -18964,6 +18949,24 @@
           "model_no": "02",
           "house_type": "059.9900",
           "rank": "1",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 11,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "02",
+          "house_type": "059.9900",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 11,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "02",
+          "house_type": "059.9900",
+          "rank": "2",
           "residence": "02",
           "applicants": 0,
           "supplied": 11,
@@ -18988,6 +18991,24 @@
           "rate_text": "-"
         },
         {
+          "model_no": "03",
+          "house_type": "075.9900A",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 8,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "03",
+          "house_type": "075.9900A",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 8,
+          "rate_text": "-"
+        },
+        {
           "model_no": "04",
           "house_type": "075.9900B",
           "rank": "1",
@@ -19002,6 +19023,24 @@
           "rank": "1",
           "residence": "02",
           "applicants": 97,
+          "supplied": 18,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "04",
+          "house_type": "075.9900B",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 18,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "04",
+          "house_type": "075.9900B",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
           "supplied": 18,
           "rate_text": "-"
         },
@@ -19024,6 +19063,24 @@
           "rate_text": "-"
         },
         {
+          "model_no": "05",
+          "house_type": "084.9900A",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 2,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "05",
+          "house_type": "084.9900A",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 2,
+          "rate_text": "-"
+        },
+        {
           "model_no": "06",
           "house_type": "084.9900B",
           "rank": "1",
@@ -19038,6 +19095,24 @@
           "rank": "1",
           "residence": "02",
           "applicants": 24,
+          "supplied": 18,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "06",
+          "house_type": "084.9900B",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 14,
+          "supplied": 18,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "06",
+          "house_type": "084.9900B",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 75,
           "supplied": 18,
           "rate_text": "-"
         },
@@ -19058,6 +19133,24 @@
           "applicants": 14,
           "supplied": 15,
           "rate_text": "4.67"
+        },
+        {
+          "model_no": "07",
+          "house_type": "104.9900",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 15,
+          "rate_text": "-"
+        },
+        {
+          "model_no": "07",
+          "house_type": "104.9900",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 13,
+          "supplied": 15,
+          "rate_text": "-"
         }
       ]
     },
@@ -20564,6 +20657,33 @@
           "rate_text": "(△205)"
         },
         {
+          "model_no": "01",
+          "house_type": "084.9700A",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 5,
+          "supplied": 443,
+          "rate_text": "(△120)"
+        },
+        {
+          "model_no": "01",
+          "house_type": "084.9700A",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 3,
+          "supplied": 443,
+          "rate_text": "(△408)"
+        },
+        {
+          "model_no": "01",
+          "house_type": "084.9700A",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 2,
+          "supplied": 443,
+          "rate_text": "(△202)"
+        },
+        {
           "model_no": "02",
           "house_type": "084.9700B",
           "rank": "1",
@@ -20591,6 +20711,33 @@
           "rate_text": "(△70)"
         },
         {
+          "model_no": "02",
+          "house_type": "084.9700B",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 1,
+          "supplied": 149,
+          "rate_text": "(△42)"
+        },
+        {
+          "model_no": "02",
+          "house_type": "084.9700B",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 149,
+          "rate_text": "(△143)"
+        },
+        {
+          "model_no": "02",
+          "house_type": "084.9700B",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 0,
+          "supplied": 149,
+          "rate_text": "(△71)"
+        },
+        {
           "model_no": "03",
           "house_type": "084.9700C",
           "rank": "1",
@@ -20612,6 +20759,33 @@
           "model_no": "03",
           "house_type": "084.9700C",
           "rank": "1",
+          "residence": "03",
+          "applicants": 0,
+          "supplied": 75,
+          "rate_text": "(△36)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.9700C",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 75,
+          "rate_text": "(△22)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.9700C",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 75,
+          "rate_text": "(△72)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.9700C",
+          "rank": "2",
           "residence": "03",
           "applicants": 0,
           "supplied": 75,
@@ -20698,6 +20872,33 @@
           "rate_text": "(△156)"
         },
         {
+          "model_no": "01",
+          "house_type": "058.1400A",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 3,
+          "supplied": 408,
+          "rate_text": "(△103)"
+        },
+        {
+          "model_no": "01",
+          "house_type": "058.1400A",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 408,
+          "rate_text": "(△347)"
+        },
+        {
+          "model_no": "01",
+          "house_type": "058.1400A",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 2,
+          "supplied": 408,
+          "rate_text": "(△171)"
+        },
+        {
           "model_no": "02",
           "house_type": "058.4900B",
           "rank": "1",
@@ -20725,6 +20926,33 @@
           "rate_text": "(△57)"
         },
         {
+          "model_no": "02",
+          "house_type": "058.4900B",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 2,
+          "supplied": 128,
+          "rate_text": "(△34)"
+        },
+        {
+          "model_no": "02",
+          "house_type": "058.4900B",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 1,
+          "supplied": 128,
+          "rate_text": "(△118)"
+        },
+        {
+          "model_no": "02",
+          "house_type": "058.4900B",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 0,
+          "supplied": 128,
+          "rate_text": "(△58)"
+        },
+        {
           "model_no": "03",
           "house_type": "058.1600C",
           "rank": "1",
@@ -20746,6 +20974,33 @@
           "model_no": "03",
           "house_type": "058.1600C",
           "rank": "1",
+          "residence": "03",
+          "applicants": 0,
+          "supplied": 103,
+          "rate_text": "(△50)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "058.1600C",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 0,
+          "supplied": 103,
+          "rate_text": "(△30)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "058.1600C",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 103,
+          "rate_text": "(△100)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "058.1600C",
+          "rank": "2",
           "residence": "03",
           "applicants": 0,
           "supplied": 103,
@@ -20832,6 +21087,33 @@
           "rate_text": "(△105)"
         },
         {
+          "model_no": "01",
+          "house_type": "084.9700A",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 5,
+          "supplied": 401,
+          "rate_text": "(△83)"
+        },
+        {
+          "model_no": "01",
+          "house_type": "084.9700A",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 6,
+          "supplied": 401,
+          "rate_text": "(△281)"
+        },
+        {
+          "model_no": "01",
+          "house_type": "084.9700A",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 2,
+          "supplied": 401,
+          "rate_text": "(△140)"
+        },
+        {
           "model_no": "02",
           "house_type": "084.9700B",
           "rank": "1",
@@ -20859,6 +21141,33 @@
           "rate_text": "(△70)"
         },
         {
+          "model_no": "02",
+          "house_type": "084.9700B",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 1,
+          "supplied": 153,
+          "rate_text": "(△43)"
+        },
+        {
+          "model_no": "02",
+          "house_type": "084.9700B",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 2,
+          "supplied": 153,
+          "rate_text": "(△143)"
+        },
+        {
+          "model_no": "02",
+          "house_type": "084.9700B",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 0,
+          "supplied": 153,
+          "rate_text": "(△72)"
+        },
+        {
           "model_no": "03",
           "house_type": "084.9700C",
           "rank": "1",
@@ -20884,6 +21193,33 @@
           "applicants": 2,
           "supplied": 71,
           "rate_text": "(△28)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.9700C",
+          "rank": "2",
+          "residence": "01",
+          "applicants": 1,
+          "supplied": 71,
+          "rate_text": "(△18)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.9700C",
+          "rank": "2",
+          "residence": "02",
+          "applicants": 0,
+          "supplied": 71,
+          "rate_text": "(△60)"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.9700C",
+          "rank": "2",
+          "residence": "03",
+          "applicants": 1,
+          "supplied": 71,
+          "rate_text": "(△29)"
         }
       ]
     },
@@ -21680,6 +22016,77 @@
       "competition": []
     },
     {
+      "id": "AH-9d4f349a61b3bcb",
+      "name": "동작 보라매역 프리센트",
+      "region": "서울",
+      "type": "무순위",
+      "subtype": "잔여세대",
+      "posted": "2026-12-24",
+      "start": "2026-12-29",
+      "end": "2026-12-30",
+      "winner": "2027-01-05",
+      "source": "청약홈",
+      "source_tag": "apply:residual",
+      "address": "서울특별시 동작구 신대방동 377-1",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+      "notice_id": "2026930054",
+      "models": [
+        {
+          "model_no": "01",
+          "house_type": "042.7600C",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "69.8670",
+          "units_total": 1,
+          "units_general": 1,
+          "units_special": 0,
+          "sale_price_10k": 66100,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "02",
+          "house_type": "043.2110D",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "70.6039",
+          "units_total": 1,
+          "units_general": 0,
+          "units_special": 1,
+          "sale_price_10k": 68700,
+          "price_basis": "분양최고금액"
+        }
+      ],
+      "competition": []
+    },
+    {
+      "id": "AH-64ce510288463a7",
+      "name": "선유 노블레르",
+      "region": "서울",
+      "type": "일반분양",
+      "subtype": "오피스텔",
+      "posted": "2026-12-24",
+      "start": "2026-12-29",
+      "end": "2027-01-05",
+      "winner": "2027-01-08",
+      "source": "청약홈",
+      "source_tag": "apply:urban",
+      "address": "서울특별시 영등포구 양평동6가 2-1",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02",
+      "notice_id": "2026950104",
+      "models": [
+        {
+          "model_no": "01",
+          "house_type": "01",
+          "exclusive_area_m2": "49.3700",
+          "supply_area_m2": "",
+          "units_total": null,
+          "units_general": 6,
+          "units_special": null,
+          "sale_price_10k": null,
+          "price_basis": ""
+        }
+      ],
+      "competition": []
+    },
+    {
       "id": "AH-621b8223a454368",
       "name": "장안 솔렌시아 아파트",
       "region": "서울",
@@ -21844,6 +22251,360 @@
           "units_general": 1,
           "units_special": 0,
           "sale_price_10k": 234600,
+          "price_basis": "분양최고금액"
+        }
+      ],
+      "competition": []
+    },
+    {
+      "id": "AH-129377383931711",
+      "name": "디에이치 반포124",
+      "region": "서울",
+      "type": "일반분양",
+      "subtype": "민영",
+      "posted": "2026-12-24",
+      "start": "2027-01-04",
+      "end": "2027-01-07",
+      "winner": "2027-01-13",
+      "source": "청약홈",
+      "source_tag": "apply:apt",
+      "address": "서울특별시 서초구 반포동 810번지 일대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+      "notice_id": "2026000608",
+      "models": [
+        {
+          "model_no": "01",
+          "house_type": "059.9800A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "81.4100",
+          "units_total": 125,
+          "units_general": 55,
+          "units_special": 70,
+          "sale_price_10k": 244760,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "02",
+          "house_type": "059.9900B",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "81.3400",
+          "units_total": 154,
+          "units_general": 68,
+          "units_special": 86,
+          "sale_price_10k": 245780,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "03",
+          "house_type": "080.7200A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "107.9700",
+          "units_total": 5,
+          "units_general": 3,
+          "units_special": 2,
+          "sale_price_10k": 321360,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "04",
+          "house_type": "080.6200B",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "108.3900",
+          "units_total": 18,
+          "units_general": 9,
+          "units_special": 9,
+          "sale_price_10k": 319330,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "05",
+          "house_type": "084.9800A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "113.0700",
+          "units_total": 512,
+          "units_general": 231,
+          "units_special": 281,
+          "sale_price_10k": 346790,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "06",
+          "house_type": "084.9900B",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "114.5000",
+          "units_total": 821,
+          "units_general": 368,
+          "units_special": 453,
+          "sale_price_10k": 347710,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "07",
+          "house_type": "084.9600C",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "114.1800",
+          "units_total": 25,
+          "units_general": 13,
+          "units_special": 12,
+          "sale_price_10k": 345020,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "08",
+          "house_type": "099.9800A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "133.3300",
+          "units_total": 81,
+          "units_general": 71,
+          "units_special": 10,
+          "sale_price_10k": 400900,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "09",
+          "house_type": "114.9200A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "152.1400",
+          "units_total": 8,
+          "units_general": 8,
+          "units_special": 0,
+          "sale_price_10k": 429870,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "10",
+          "house_type": "114.9700B",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "154.7000",
+          "units_total": 31,
+          "units_general": 26,
+          "units_special": 5,
+          "sale_price_10k": 453460,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "11",
+          "house_type": "114.9800C",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "153.8600",
+          "units_total": 4,
+          "units_general": 4,
+          "units_special": 0,
+          "sale_price_10k": 423110,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "12",
+          "house_type": "130.9600A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "173.8600",
+          "units_total": 12,
+          "units_general": 10,
+          "units_special": 2,
+          "sale_price_10k": 480780,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "13",
+          "house_type": "130.8900C",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "173.8300",
+          "units_total": 5,
+          "units_general": 5,
+          "units_special": 0,
+          "sale_price_10k": 472820,
+          "price_basis": "분양최고금액"
+        }
+      ],
+      "competition": []
+    },
+    {
+      "id": "AH-634211734bf0f24",
+      "name": "서대문포레스트힐 중앙하이츠",
+      "region": "서울",
+      "type": "일반분양",
+      "subtype": "민영",
+      "posted": "2026-12-24",
+      "start": "2027-01-04",
+      "end": "2027-01-07",
+      "winner": "2027-01-13",
+      "source": "청약홈",
+      "source_tag": "apply:apt",
+      "address": "서울특별시 서대문구 홍은동 322-1 일원",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+      "notice_id": "2026000652",
+      "models": [
+        {
+          "model_no": "01",
+          "house_type": "036.8514G",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "46.7026",
+          "units_total": 2,
+          "units_general": 2,
+          "units_special": 0,
+          "sale_price_10k": 53900,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "02",
+          "house_type": "059.9569A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "75.2933",
+          "units_total": 28,
+          "units_general": 12,
+          "units_special": 16,
+          "sale_price_10k": 99600,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "03",
+          "house_type": "061.3222B",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "76.6617",
+          "units_total": 8,
+          "units_general": 3,
+          "units_special": 5,
+          "sale_price_10k": 94500,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "04",
+          "house_type": "073.0879C",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "91.2233",
+          "units_total": 3,
+          "units_general": 2,
+          "units_special": 1,
+          "sale_price_10k": 115600,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "05",
+          "house_type": "073.0211D",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "90.9406",
+          "units_total": 5,
+          "units_general": 2,
+          "units_special": 3,
+          "sale_price_10k": 112200,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "06",
+          "house_type": "073.1482H",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "91.0863",
+          "units_total": 3,
+          "units_general": 2,
+          "units_special": 1,
+          "sale_price_10k": 117100,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "07",
+          "house_type": "073.0879P",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "91.2233",
+          "units_total": 2,
+          "units_general": 2,
+          "units_special": 0,
+          "sale_price_10k": 135400,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "08",
+          "house_type": "079.0764F",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "98.2581",
+          "units_total": 7,
+          "units_general": 3,
+          "units_special": 4,
+          "sale_price_10k": 115100,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "09",
+          "house_type": "079.0764P",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "98.2581",
+          "units_total": 1,
+          "units_general": 1,
+          "units_special": 0,
+          "sale_price_10k": 138700,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "10",
+          "house_type": "084.9768E",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "105.2847",
+          "units_total": 16,
+          "units_general": 4,
+          "units_special": 12,
+          "sale_price_10k": 129700,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "11",
+          "house_type": "084.9768P",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "105.2847",
+          "units_total": 2,
+          "units_general": 2,
+          "units_special": 0,
+          "sale_price_10k": 156200,
+          "price_basis": "분양최고금액"
+        }
+      ],
+      "competition": []
+    },
+    {
+      "id": "AH-9ec966394a5817a",
+      "name": "천안역 파크드림 리센트",
+      "region": "충남",
+      "type": "일반분양",
+      "subtype": "민영",
+      "posted": "2026-12-24",
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "winner": "2027-01-26",
+      "source": "청약홈",
+      "source_tag": "apply:apt",
+      "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+      "notice_id": "2026000534",
+      "models": [
+        {
+          "model_no": "01",
+          "house_type": "084.9840A",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "120.2570",
+          "units_total": 154,
+          "units_general": 75,
+          "units_special": 79,
+          "sale_price_10k": 59000,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "02",
+          "house_type": "084.9950B",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "120.2730",
+          "units_total": 70,
+          "units_general": 28,
+          "units_special": 42,
+          "sale_price_10k": 59000,
+          "price_basis": "분양최고금액"
+        },
+        {
+          "model_no": "03",
+          "house_type": "084.7610C",
+          "exclusive_area_m2": "",
+          "supply_area_m2": "119.9420",
+          "units_total": 43,
+          "units_general": 19,
+          "units_special": 24,
+          "sale_price_10k": 60000,
           "price_basis": "분양최고금액"
         }
       ],
@@ -22248,7 +23009,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "(선암동,선운리버프라임)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061188&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061188",
       "notice_deadline": "2026-11-11",
@@ -24881,7 +25642,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "(송정동,송정하우스디)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061193&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061193",
       "notice_deadline": "2026-11-18",
@@ -24960,7 +25721,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "일원 안산신길2 공공주택지구 내 A-6블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061189&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061189",
       "notice_deadline": "2026-11-24",
@@ -25015,7 +25776,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "안산신길2 B-1",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061196&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061196",
       "notice_deadline": "2026-11-18",
@@ -25154,7 +25915,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "인천가정2지구 A-2블록 일원",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061197&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061197",
       "notice_deadline": "2026-11-09",
@@ -25195,7 +25956,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "인천가정2  공동지구내 B2블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061198&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061198",
       "notice_deadline": "2026-11-10",
@@ -25562,7 +26323,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "장항동 일원 고양장항 공공주택지구내 A-4블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061199&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061199",
       "notice_deadline": "2026-11-13",
@@ -25714,7 +26475,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "안산신길2 B-1",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061205&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061205",
       "notice_deadline": "2026-11-18",
@@ -26584,7 +27345,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "(아양동,서희스타힐스 NHF)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061201",
       "notice_deadline": "2026-11-16",
@@ -27150,7 +27911,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "039.6602",
@@ -27686,7 +28447,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "(무실동)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061207&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061207",
       "notice_deadline": "2026-11-27",
@@ -28664,7 +29425,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "일원 의정부우정 공공주택지구 A-1블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061211",
       "notice_deadline": "2026-12-10",
@@ -32876,7 +33637,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "(목동동,산내마을2단지센트럴리움)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061210",
       "notice_deadline": "2026-11-26",
@@ -33001,7 +33762,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "별하람마을 3단지 서희스타힐스NHF(와동동)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061212",
       "notice_deadline": "2026-11-26",
@@ -33095,7 +33856,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "40"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.4900A",
@@ -33922,7 +34683,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-c4dfffd7dbd437e",
@@ -34382,7 +35143,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(충북혁신도시센텀클래스)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061214&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
       "notice_id": "0000061214",
       "notice_deadline": "2026-12-07",
@@ -34393,7 +35154,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "40"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "84.7300A",
@@ -35355,7 +36116,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-435b415a586b124",
@@ -35380,7 +36141,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-860c494831ab048",
@@ -35513,23 +36274,6 @@
           "lh_supply_table": "dsList01"
         }
       ]
-    },
-    {
-      "id": "SH-4e8622d6b1ff032",
-      "notice_id": "313843",
-      "region": "서울",
-      "name": "2026년 제2차 보증금지원형 장기안심주택 입주자 모집공고",
-      "type": "임대",
-      "subtype": "장기안심주택",
-      "source": "서울주거포털 SH",
-      "source_tag": "sh:rent",
-      "posted": "2026-11-25",
-      "start": "",
-      "end": "",
-      "winner": "2027-03-18",
-      "address": "",
-      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
-      "notice_deadline": ""
     },
     {
       "id": "LH-8d2ed9ead3ebe3d",
@@ -36203,7 +36947,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "61.9800A",
@@ -36663,8 +37407,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
-      "schedule_cached": true,
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "26.34",
@@ -36891,7 +37634,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "14-3 울산태화강변 공공주택지구 A-2블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061223&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061223",
       "notice_deadline": "2026-12-16",
@@ -36902,7 +37645,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.7300B",
@@ -36957,7 +37700,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-3e73a25bffd3308",
@@ -37123,7 +37866,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "48"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "31AS",
@@ -37192,7 +37935,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "26.34",
@@ -37233,7 +37976,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "36"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-9c49fc40e35bf06",
@@ -37374,7 +38117,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061222",
       "notice_deadline": "2026-12-18",
@@ -37385,7 +38128,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.0000A",
@@ -37457,7 +38200,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "536번지 일원 의정부법조타운 공공주택지구내 S3블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061221",
       "notice_deadline": "2026-12-18",
@@ -37468,7 +38211,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.0000A",
@@ -37552,6 +38295,7 @@
         "ais_tp_cd": "05"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "084.0000",
@@ -37661,7 +38405,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "16 대학생/청년",
@@ -37935,6 +38679,7 @@
         "ais_tp_cd": "08"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "16평(503동)",
@@ -38094,6 +38839,7 @@
         "ais_tp_cd": "09"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "26형",
@@ -38134,7 +38880,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-b1e284285550824",
@@ -38159,7 +38905,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-8825c64bc8031a1",
@@ -38184,7 +38930,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-29965bd0b45b537",
@@ -38209,7 +38955,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "16 대학생/청년",
@@ -38391,6 +39137,7 @@
         "ais_tp_cd": "48"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "31A",
@@ -38504,7 +39251,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "화성동탄2 C-27블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061218",
       "notice_deadline": "2026-12-17",
@@ -38515,7 +39262,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.6300A",
@@ -38739,7 +39486,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "시흥거모지구 내 A-10블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061220",
       "notice_deadline": "2027-01-05",
@@ -38750,7 +39497,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "51.0000A",
@@ -38808,7 +39555,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "시흥거모지구 내 A-10블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061230",
       "notice_deadline": "2027-01-05",
@@ -38819,7 +39566,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "51.0000A",
@@ -38888,7 +39635,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.0000A",
@@ -38960,7 +39707,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "536번지 일원 의정부법조타운 공공주택지구내 S3블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061232",
       "notice_deadline": "2026-12-18",
@@ -38971,7 +39718,7 @@
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "59.0000A",
@@ -39055,6 +39802,7 @@
         "ais_tp_cd": "09"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "36.4000",
@@ -39112,7 +39860,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "39.8800",
@@ -39178,7 +39926,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-dfa7bc4bc09d1d8",
@@ -39229,7 +39978,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-862ef4d9f1bae9f",
@@ -39507,6 +40257,7 @@
         "ais_tp_cd": "10"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "21형(창업(주거약자용))",
@@ -39674,6 +40425,7 @@
         "ais_tp_cd": "42"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "55A 신혼부부(주거약자)",
@@ -39855,6 +40607,7 @@
         "ais_tp_cd": "10"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "21(청년)",
@@ -39951,8 +40704,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
-      "schedule_cached": true
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-1f50d4b76914bac",
@@ -39977,7 +40729,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "11"
       },
-      "lh_detail_attempted_at": "2026-12-24 12:01 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "74형",
@@ -40047,6 +40799,7 @@
         "ais_tp_cd": "10"
       },
       "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "16A(대학생, 청년)",
@@ -40185,7 +40938,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-6407a757055738f",
@@ -40210,7 +40964,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-a2e86c1a896c405",
@@ -40235,7 +40990,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-de1586238a1d1fd",
@@ -40260,7 +41016,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-9d2a65af14c5e67",
@@ -40314,7 +41070,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "수원당수지구 내 B-3블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061235",
       "notice_deadline": "2026-12-30",
@@ -40394,7 +41150,8 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "21A(대학생, 청년)",
@@ -40519,7 +41276,8 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "37.1300",
@@ -40574,7 +41332,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "26,27㎡형",
@@ -40643,7 +41401,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-b7edd5413df950e",
@@ -40668,7 +41426,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "26,27㎡형",
@@ -40760,7 +41518,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "수원당수지구 내 B-3블록",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061239",
       "notice_deadline": "2026-12-30",
@@ -40840,7 +41598,7 @@
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "16형(대학생/청년)",
@@ -40993,8 +41751,7 @@
         "upp_ais_tp_cd": "39",
         "ais_tp_cd": "42"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
-      "schedule_cached": true,
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "models": [
         {
           "model_no": "46A(신혼부부,한부모가족)",
@@ -41080,7 +41837,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "schedule_cached": true
     },
     {
@@ -41106,8 +41863,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
-      "schedule_cached": true
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-47fbe5c62df194e",
@@ -41132,7 +41888,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "schedule_cached": true
     },
     {
@@ -41158,7 +41914,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-7e0f7dbade91380",
@@ -41183,7 +41939,8 @@
         "upp_ais_tp_cd": "39",
         "ais_tp_cd": "42"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
+      "schedule_cached": true,
       "models": [
         {
           "model_no": "46A-s(주거약자용)",
@@ -41289,6 +42046,23 @@
       "notice_deadline": ""
     },
     {
+      "id": "SH-3326c22afd366c5",
+      "notice_id": "315491",
+      "region": "서울",
+      "name": "2026년 제2차 일반주택형 미리내집 입주자 모집공고(2026.12.24.)",
+      "type": "임대",
+      "subtype": "도시형생활주택",
+      "source": "서울주거포털 SH",
+      "source_tag": "sh:rent",
+      "posted": "2026-12-24",
+      "start": "",
+      "end": "",
+      "winner": "2027-06-08",
+      "address": "",
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315491",
+      "notice_deadline": ""
+    },
+    {
       "id": "LH-dff1f09d9466116",
       "name": "[광주전남지역본부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
       "region": "광주",
@@ -41311,7 +42085,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST",
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
       "schedule_cached": true
     },
     {
@@ -41337,7 +42111,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-920fc2d13aecd21",
@@ -41362,7 +42137,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-599de0d1b96c3eb",
@@ -41387,7 +42162,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-7efdd860309699a",
@@ -41412,7 +42187,7 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST"
     },
     {
       "id": "LH-ecdc7d44dadbbc5",
@@ -41437,7 +42212,8 @@
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
       },
-      "lh_detail_attempted_at": "2026-12-24 21:09 KST"
+      "lh_detail_attempted_at": "2026-12-25 11:52 KST",
+      "schedule_cached": true
     },
     {
       "id": "LH-1061d9c48b245f2",
@@ -41487,17 +42263,17 @@
     "lh_supply_and_detail": "LH 분양임대공고별 공급·상세",
     "lh_api_coverage": {
       "total_notices": 252,
-      "attempted": 64,
-      "skipped": 28,
+      "attempted": 48,
+      "skipped": 43,
       "stop_reason": "time_limit",
-      "archived_unchanged": 160,
+      "archived_unchanged": 161,
       "missing_identifiers": 0,
-      "any_api_success": 57,
-      "both_api_success": 32,
+      "any_api_success": 34,
+      "both_api_success": 26,
       "with_sale_prices": 8,
-      "with_deposits": 3,
-      "with_monthly_rent": 3,
-      "with_subscription_dates": 32
+      "with_deposits": 1,
+      "with_monthly_rent": 1,
+      "with_subscription_dates": 21
     }
   }
 }
