@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "generated_at": "2027-01-01 12:48 KST",
+  "generated_at": "2027-01-01 22:40 KST",
   "sources": [
     "청약홈",
     "GH 경기주택도시공사",
@@ -50,7 +50,7 @@
       "count": 8
     },
     "GH 임대주택": {
-      "status": "cached",
+      "status": "ok",
       "count": 7
     },
     "GH 매입임대": {
@@ -24115,12 +24115,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-05",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-17",
+      "end": "2026-11-19",
+      "winner": "2026-11-23",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상북도 경주시 건천읍 대곡용명길 27(건천휴먼시아)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021025&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021025",
       "notice_deadline": "2026-11-19",
@@ -24130,7 +24130,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-f680c6cd0a92172",
@@ -24187,12 +24188,12 @@
       "type": "공공분양",
       "subtype": "분양주택",
       "posted": "2026-11-05",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-24",
+      "winner": "2026-11-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "경기도 수원시 영통구 광교마을로 156(하동,광교마을40단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021009&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "2015122300021009",
       "notice_deadline": "2026-11-24",
@@ -24202,7 +24203,8 @@
         "spl_inf_tp_cd": "051",
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-d22ad067ab60d9c",
@@ -24298,7 +24300,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-be8e95b2344eb76",
@@ -24336,7 +24339,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(아양동,서희스타힐스 NHF)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061206",
       "notice_deadline": "2026-11-16",
@@ -24346,7 +24349,8 @@
         "spl_inf_tp_cd": "060",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-156be8088b8a714",
@@ -24355,12 +24359,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-06",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-24",
+      "end": "2026-11-25",
+      "winner": "2027-02-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "전북특별자치도 남원시 노송로 1255-9(노암동,주공아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021022&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "2015122300021022",
       "notice_deadline": "2026-11-24",
@@ -24370,7 +24374,8 @@
         "spl_inf_tp_cd": "061",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-d57acd2a634860e",
@@ -24384,7 +24389,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "",
+      "address": "시흥거모A-6BL",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061204&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "notice_id": "0000061204",
       "notice_deadline": "2026-11-27",
@@ -24394,7 +24399,66 @@
         "spl_inf_tp_cd": "390",
         "upp_ais_tp_cd": "39",
         "ais_tp_cd": "39"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "55.0000A",
+          "house_type": "55.0000A",
+          "exclusive_area_m2": "55.66",
+          "supply_area_m2": "79.047",
+          "units_total": 318,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 428684000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59.0000A",
+          "house_type": "59.0000A",
+          "exclusive_area_m2": "59.61",
+          "supply_area_m2": "84.6567",
+          "units_total": 53,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 458812000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59.0000B",
+          "house_type": "59.0000B",
+          "exclusive_area_m2": "59.58",
+          "supply_area_m2": "84.6141",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 458299000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59.0000C",
+          "house_type": "59.0000C",
+          "exclusive_area_m2": "59.5",
+          "supply_area_m2": "84.5005",
+          "units_total": 59,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 457877000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-45a2df8b24b4898",
@@ -24403,12 +24467,12 @@
       "type": "공공분양",
       "subtype": "분양주택",
       "posted": "2026-11-06",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-16",
+      "end": "2026-12-23",
+      "winner": "2026-12-23",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "부산광역시 해운대구 해운대로 732(중동,해운대경남아너스빌)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021006&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "2015122300021006",
       "notice_deadline": "2026-12-23",
@@ -24418,7 +24482,24 @@
         "spl_inf_tp_cd": "051",
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "039.6602",
+          "house_type": "039.6602",
+          "exclusive_area_m2": "39.6602",
+          "supply_area_m2": "75.6733",
+          "units_total": 8,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-d061b488631437d",
@@ -24427,12 +24508,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-09",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-16",
+      "end": "2026-11-17",
+      "winner": "2027-03-11",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "인천광역시 남동구 논현로 45(논현동,논현휴먼시아 하늘마을)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021031&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021031",
       "notice_deadline": "2026-11-17",
@@ -24442,7 +24523,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39",
+          "house_type": "39",
+          "exclusive_area_m2": "39.72",
+          "supply_area_m2": "58.0635",
+          "units_total": 60,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-6bd61c064334dcd",
@@ -24466,7 +24564,8 @@
         "spl_inf_tp_cd": "051",
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-8ef604137ac32e9",
@@ -24475,12 +24574,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-09",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-25",
+      "end": "2026-11-27",
+      "winner": "2027-03-10",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "강원특별자치도 원주시 치악로 2050(태장동,원주태장LH 천년나무 5단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021011&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "notice_id": "2015122300021011",
       "notice_deadline": "2026-11-27",
@@ -24490,7 +24589,80 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "23",
+          "house_type": "23",
+          "exclusive_area_m2": "23.48",
+          "supply_area_m2": "38.2282",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26",
+          "house_type": "26",
+          "exclusive_area_m2": "26.38",
+          "supply_area_m2": "41.5582",
+          "units_total": 60,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26(주거약자)",
+          "house_type": "26(주거약자)",
+          "exclusive_area_m2": "26.37",
+          "supply_area_m2": "41.5425",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "21",
+          "house_type": "21",
+          "exclusive_area_m2": "21.93",
+          "supply_area_m2": "34.2175",
+          "units_total": 60,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26",
+          "house_type": "26",
+          "exclusive_area_m2": "26.73",
+          "supply_area_m2": "41.7069",
+          "units_total": 40,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-9f8a1a6dbc758fd",
@@ -24514,7 +24686,24 @@
         "spl_inf_tp_cd": "061",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "49",
+          "house_type": "49",
+          "exclusive_area_m2": "49.96",
+          "supply_area_m2": "67.4821",
+          "units_total": 100,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-64a9a64cf482216",
@@ -24523,12 +24712,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-10",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-17",
+      "end": "2026-11-19",
+      "winner": "2026-11-23",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상북도 경주시 건천읍 대곡용명길 27(건천휴먼시아)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021030&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021030",
       "notice_deadline": "2026-11-19",
@@ -24538,7 +24727,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-f87a39f52cfda5e",
@@ -24562,7 +24752,8 @@
         "spl_inf_tp_cd": "063",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-026a55eb1847f58",
@@ -24586,7 +24777,38 @@
         "spl_inf_tp_cd": "050",
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "74.8400A",
+          "house_type": "74.8400A",
+          "exclusive_area_m2": "74.84",
+          "supply_area_m2": "101.7551",
+          "units_total": 54,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 376966000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "84.7900A",
+          "house_type": "84.7900A",
+          "exclusive_area_m2": "84.79",
+          "supply_area_m2": "115.2834",
+          "units_total": 100,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 427109000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-d5bdd73c26a392b",
@@ -24610,7 +24832,8 @@
         "spl_inf_tp_cd": "136",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-3f8181a51828807",
@@ -24634,7 +24857,136 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "26A",
+          "house_type": "26A",
+          "exclusive_area_m2": "26.92",
+          "supply_area_m2": "40.4695",
+          "units_total": 38,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26A(주거약자)",
+          "house_type": "26A(주거약자)",
+          "exclusive_area_m2": "26.92",
+          "supply_area_m2": "40.4695",
+          "units_total": 14,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33A",
+          "house_type": "33A",
+          "exclusive_area_m2": "33.97",
+          "supply_area_m2": "51.068",
+          "units_total": 56,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26A",
+          "house_type": "26A",
+          "exclusive_area_m2": "26.96",
+          "supply_area_m2": "40.9733",
+          "units_total": 48,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26A(주거약자)",
+          "house_type": "26A(주거약자)",
+          "exclusive_area_m2": "26.96",
+          "supply_area_m2": "40.9733",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46A",
+          "house_type": "46A",
+          "exclusive_area_m2": "46.93",
+          "supply_area_m2": "71.3234",
+          "units_total": 16,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33형",
+          "house_type": "33형",
+          "exclusive_area_m2": "33.54",
+          "supply_area_m2": "46.8231",
+          "units_total": 14,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59형",
+          "house_type": "59형",
+          "exclusive_area_m2": "59.26",
+          "supply_area_m2": "82.7292",
+          "units_total": 7,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59형",
+          "house_type": "59형",
+          "exclusive_area_m2": "59.26",
+          "supply_area_m2": "81.2298",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-5b1034f46eff3c8",
@@ -24658,7 +25010,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39.87",
+          "house_type": "39.87",
+          "exclusive_area_m2": "26.37",
+          "supply_area_m2": "39.05",
+          "units_total": 370,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "42.93",
+          "house_type": "42.93",
+          "exclusive_area_m2": "31.32",
+          "supply_area_m2": "43.92",
+          "units_total": 130,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-4fa8a22e1d5f1df",
@@ -24682,7 +25065,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "36A",
+          "house_type": "36A",
+          "exclusive_area_m2": "36.56",
+          "supply_area_m2": "57.9686",
+          "units_total": 22,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "44A",
+          "house_type": "44A",
+          "exclusive_area_m2": "44.28",
+          "supply_area_m2": "69.6968",
+          "units_total": 12,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-06ba45800924bea",
@@ -24706,7 +25120,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "32A",
+          "house_type": "32A",
+          "exclusive_area_m2": "32.32",
+          "supply_area_m2": "51.5364",
+          "units_total": 19,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-2bd239aa0ec5558",
@@ -24715,12 +25146,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-11",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "winner": "2027-04-15",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "산곡솔마루아파트",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021052&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "notice_id": "2015122300021052",
       "notice_deadline": "2026-11-25",
@@ -24730,7 +25161,8 @@
         "spl_inf_tp_cd": "063",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-90083b449f508fb",
@@ -24739,12 +25171,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-12",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-26",
+      "end": "2026-11-26",
+      "winner": "2027-02-04",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "대전광역시 중구 보문산로161번길 55(문화동,주공1차아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021012&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "2015122300021012",
       "notice_deadline": "2026-11-26",
@@ -24754,7 +25186,24 @@
         "spl_inf_tp_cd": "061",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "17",
+          "house_type": "17",
+          "exclusive_area_m2": "39.69",
+          "supply_area_m2": "56.02",
+          "units_total": 130,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-1ee62ea3867b2b1",
@@ -24763,12 +25212,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-12",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "winner": "2027-04-06",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상남도 밀양시 중앙로 47(가곡동,가곡주공아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021041&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "notice_id": "2015122300021041",
       "notice_deadline": "2026-11-27",
@@ -24778,7 +25227,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "26.37",
+          "house_type": "26.37",
+          "exclusive_area_m2": "26.37",
+          "supply_area_m2": "37.13",
+          "units_total": 120,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "31.32",
+          "house_type": "31.32",
+          "exclusive_area_m2": "31.32",
+          "supply_area_m2": "42.19",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-75a3e027b8f767f",
@@ -24787,12 +25267,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-12",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "winner": "2026-12-16",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "울산광역시 중구 다전로 277(다운동,울산다운2 6단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021060&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "notice_id": "2015122300021060",
       "notice_deadline": "2026-11-25",
@@ -24802,7 +25282,94 @@
         "spl_inf_tp_cd": "063",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "16(대학생,청년)",
+          "house_type": "16(대학생,청년)",
+          "exclusive_area_m2": "16.99",
+          "supply_area_m2": "26.4024",
+          "units_total": 222,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26(고령자)",
+          "house_type": "26(고령자)",
+          "exclusive_area_m2": "26.52",
+          "supply_area_m2": "41.2119",
+          "units_total": 21,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26(주거급여수급자)",
+          "house_type": "26(주거급여수급자)",
+          "exclusive_area_m2": "26.52",
+          "supply_area_m2": "41.2119",
+          "units_total": 39,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26(청년)",
+          "house_type": "26(청년)",
+          "exclusive_area_m2": "26.52",
+          "supply_area_m2": "41.2119",
+          "units_total": 21,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36A(신혼부부)",
+          "house_type": "36A(신혼부부)",
+          "exclusive_area_m2": "36.74",
+          "supply_area_m2": "57.0938",
+          "units_total": 66,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36A(청년)",
+          "house_type": "36A(청년)",
+          "exclusive_area_m2": "36.74",
+          "supply_area_m2": "57.0938",
+          "units_total": 33,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-168b760f488041f",
@@ -24811,12 +25378,12 @@
       "type": "임대",
       "subtype": "공공분양(신혼희망)",
       "posted": "2026-11-12",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "winner": "2026-12-16",
       "source": "LH 청약플러스",
       "source_tag": "lh:39",
-      "address": "",
+      "address": "울산광역시 울주군 범서읍 다운서사로 240(서사시티프라디움)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021062&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "notice_id": "2015122300021062",
       "notice_deadline": "2026-11-25",
@@ -24826,7 +25393,38 @@
         "spl_inf_tp_cd": "063",
         "upp_ais_tp_cd": "39",
         "ais_tp_cd": "42"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "55",
+          "house_type": "55",
+          "exclusive_area_m2": "55.93",
+          "supply_area_m2": "80.0661",
+          "units_total": 203,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "55(주거약자)",
+          "house_type": "55(주거약자)",
+          "exclusive_area_m2": "55.93",
+          "supply_area_m2": "80.0661",
+          "units_total": 29,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-6b7511a3ea653f7",
@@ -24850,7 +25448,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39.9300",
+          "house_type": "39.9300",
+          "exclusive_area_m2": "26.37",
+          "supply_area_m2": "39.93",
+          "units_total": 100,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-60849fe33668fb2",
@@ -24874,7 +25489,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-b51296f52be6f20",
@@ -24898,7 +25514,122 @@
         "spl_inf_tp_cd": "063",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "10"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "16A(대학+사초생)",
+          "house_type": "16A(대학+사초생)",
+          "exclusive_area_m2": "16.91",
+          "supply_area_m2": "27.3497",
+          "units_total": 70,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36A(신혼부부)",
+          "house_type": "36A(신혼부부)",
+          "exclusive_area_m2": "36.91",
+          "supply_area_m2": "59.6972",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "16(수급자,고령자)",
+          "house_type": "16(수급자,고령자)",
+          "exclusive_area_m2": "16.78",
+          "supply_area_m2": "25.7438",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "16청년",
+          "house_type": "16청년",
+          "exclusive_area_m2": "16.78",
+          "supply_area_m2": "25.7438",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36(수급자,고령자)",
+          "house_type": "36(수급자,고령자)",
+          "exclusive_area_m2": "36.38",
+          "supply_area_m2": "55.8142",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26A(고령자)",
+          "house_type": "26A(고령자)",
+          "exclusive_area_m2": "26.82",
+          "supply_area_m2": "44.0702",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "26B(주거약자)",
+          "house_type": "26B(주거약자)",
+          "exclusive_area_m2": "26.82",
+          "supply_area_m2": "44.0702",
+          "units_total": 4,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36A(신혼부부등)",
+          "house_type": "36A(신혼부부등)",
+          "exclusive_area_m2": "36.93",
+          "supply_area_m2": "60.6828",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-76c1f9acc0865e8",
@@ -24907,9 +25638,9 @@
       "type": "임대",
       "subtype": "주거복지",
       "posted": "2026-11-13",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "winner": "2027-01-07",
       "source": "LH 청약플러스",
       "source_tag": "lh:13",
       "address": "",
@@ -24922,7 +25653,8 @@
         "spl_inf_tp_cd": "144",
         "upp_ais_tp_cd": "13",
         "ais_tp_cd": "26"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-2c899ad36ece6be",
@@ -24936,7 +25668,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:05",
-      "address": "",
+      "address": "일원 의정부우정 공공주택지구 A-1블록",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "notice_id": "0000061211",
       "notice_deadline": "2026-12-10",
@@ -24946,7 +25678,24 @@
         "spl_inf_tp_cd": "050",
         "upp_ais_tp_cd": "05",
         "ais_tp_cd": "05"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "59.0000O",
+          "house_type": "59.0000O",
+          "exclusive_area_m2": "59.34",
+          "supply_area_m2": "84.1905",
+          "units_total": 433,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": 386784000,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "LH 공급정보 제공금액 (원문 확인)",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-fb652b791d6effa",
@@ -24980,12 +25729,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-30",
+      "end": "2026-12-01",
+      "winner": "2027-03-15",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상남도 창녕군 창녕읍 창녕대로 196",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021047&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021047",
       "notice_deadline": "2026-12-01",
@@ -24995,7 +25744,52 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "33A",
+          "house_type": "33A",
+          "exclusive_area_m2": "33.74",
+          "supply_area_m2": "53.5286",
+          "units_total": 15,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33B",
+          "house_type": "33B",
+          "exclusive_area_m2": "33.52",
+          "supply_area_m2": "53.1026",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.78",
+          "supply_area_m2": "73.2923",
+          "units_total": 15,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-30370adf33a158f",
@@ -25004,12 +25798,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-26",
+      "end": "2026-11-26",
+      "winner": "2027-03-12",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상남도 양산시 상북면 양산대로 1360(양산대석휴먼시아)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021088&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021088",
       "notice_deadline": "2026-11-26",
@@ -25019,7 +25813,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39",
+          "house_type": "39",
+          "exclusive_area_m2": "39.43",
+          "supply_area_m2": "58.4551",
+          "units_total": 60,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-ea802e8a42e0438",
@@ -25043,7 +25854,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-928b6da173be3af",
@@ -25261,12 +26073,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "winner": "2027-03-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "충청북도 증평군 증평읍 송산로 30",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021101&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021101",
       "notice_deadline": "2026-12-01",
@@ -25276,7 +26088,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-8d2b91c762efc57",
@@ -25300,7 +26113,178 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "29형",
+          "house_type": "29형",
+          "exclusive_area_m2": "29.99",
+          "supply_area_m2": "45.7097",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36형",
+          "house_type": "36형",
+          "exclusive_area_m2": "36.84",
+          "supply_area_m2": "56.1502",
+          "units_total": 80,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46형",
+          "house_type": "46형",
+          "exclusive_area_m2": "46.76",
+          "supply_area_m2": "71.2699",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33",
+          "house_type": "33",
+          "exclusive_area_m2": "33.39",
+          "supply_area_m2": "47.7566",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39",
+          "house_type": "39",
+          "exclusive_area_m2": "39.57",
+          "supply_area_m2": "56.5956",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "67.0795",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33㎡형",
+          "house_type": "33㎡형",
+          "exclusive_area_m2": "33.95",
+          "supply_area_m2": "49.3947",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39㎡형",
+          "house_type": "39㎡형",
+          "exclusive_area_m2": "39.8",
+          "supply_area_m2": "57.9061",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46㎡형",
+          "house_type": "46㎡형",
+          "exclusive_area_m2": "46.99",
+          "supply_area_m2": "68.367",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "65.7327",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "51",
+          "house_type": "51",
+          "exclusive_area_m2": "51.93",
+          "supply_area_m2": "72.7825",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59",
+          "house_type": "59",
+          "exclusive_area_m2": "59.88",
+          "supply_area_m2": "83.9248",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-32cc1cf4587d79a",
@@ -25350,12 +26334,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "winner": "2027-03-25",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상남도 거제시 장평2로 36(장평동,장평3주공아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021093&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021093",
       "notice_deadline": "2026-11-30",
@@ -25365,7 +26349,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-0a20ef33e73386e",
@@ -25566,12 +26551,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-26",
+      "end": "2026-11-26",
+      "winner": "2027-03-25",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "충청북도 괴산군 괴산읍 남산1길 25(동부주공아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021059&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021059",
       "notice_deadline": "2026-11-26",
@@ -25581,7 +26566,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-e30a7bdf270444d",
@@ -25605,7 +26591,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "36",
+          "house_type": "36",
+          "exclusive_area_m2": "36.54",
+          "supply_area_m2": "53.6026",
+          "units_total": 25,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "45",
+          "house_type": "45",
+          "exclusive_area_m2": "45.32",
+          "supply_area_m2": "66.4825",
+          "units_total": 70,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-b4ebfe16320117c",
@@ -25893,12 +26910,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "winner": "2027-03-31",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경기도 안산시 단원구 화정로 9(선부동,주공아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021068&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "notice_id": "2015122300021068",
       "notice_deadline": "2026-11-25",
@@ -25908,7 +26925,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39.8500",
+          "house_type": "39.8500",
+          "exclusive_area_m2": "26.37",
+          "supply_area_m2": "39.85",
+          "units_total": 117,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-22d1f1071980ada",
@@ -25917,12 +26951,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-12-01",
+      "end": "2026-12-02",
+      "winner": "2027-02-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상남도 양산시 물금읍 청운로 41(양산신도시엘에이치아파트1단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021069",
       "notice_deadline": "2026-12-02",
@@ -25932,7 +26966,192 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "33형",
+          "house_type": "33형",
+          "exclusive_area_m2": "33.83",
+          "supply_area_m2": "50.116",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39형",
+          "house_type": "39형",
+          "exclusive_area_m2": "39.56",
+          "supply_area_m2": "58.6044",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33형",
+          "house_type": "33형",
+          "exclusive_area_m2": "33.83",
+          "supply_area_m2": "50.1676",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36㎡",
+          "house_type": "36㎡",
+          "exclusive_area_m2": "36.65",
+          "supply_area_m2": "52.4038",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39㎡",
+          "house_type": "39㎡",
+          "exclusive_area_m2": "39.48",
+          "supply_area_m2": "56.4502",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46㎡",
+          "house_type": "46㎡",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "67.0597",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33㎡",
+          "house_type": "33㎡",
+          "exclusive_area_m2": "33.55",
+          "supply_area_m2": "48.0804",
+          "units_total": 40,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46㎡",
+          "house_type": "46㎡",
+          "exclusive_area_m2": "46.43",
+          "supply_area_m2": "66.5387",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "51㎡",
+          "house_type": "51㎡",
+          "exclusive_area_m2": "51.55",
+          "supply_area_m2": "73.8762",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33",
+          "house_type": "33",
+          "exclusive_area_m2": "33.24",
+          "supply_area_m2": "49.2751",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39",
+          "house_type": "39",
+          "exclusive_area_m2": "39.63",
+          "supply_area_m2": "58.6857",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "68.7177",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "55",
+          "house_type": "55",
+          "exclusive_area_m2": "55.83",
+          "supply_area_m2": "81.8019",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-4cc668ca4cd7cca",
@@ -26065,12 +27284,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "winner": "2027-04-02",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "강원특별자치도 원주시 만대로 96(무실동,원주무실5단지아파트, 501동)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021020",
       "notice_deadline": "2026-12-01",
@@ -26080,7 +27299,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-63647aa0104ca50",
@@ -26255,12 +27475,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "winner": "2027-03-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "충청북도 음성군 감곡면 오향로 31(음성감곡휴먼시아)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021090",
       "notice_deadline": "2026-12-02",
@@ -26270,7 +27490,164 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39㎡형",
+          "house_type": "39㎡형",
+          "exclusive_area_m2": "39.57",
+          "supply_area_m2": "57.9235",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36",
+          "house_type": "36",
+          "exclusive_area_m2": "36.55",
+          "supply_area_m2": "54.0803",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "51",
+          "house_type": "51",
+          "exclusive_area_m2": "51.88",
+          "supply_area_m2": "76.763",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "29",
+          "house_type": "29",
+          "exclusive_area_m2": "29.25",
+          "supply_area_m2": "42.7324",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "29(주거약자)",
+          "house_type": "29(주거약자)",
+          "exclusive_area_m2": "29.23",
+          "supply_area_m2": "42.7032",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33",
+          "house_type": "33",
+          "exclusive_area_m2": "33.48",
+          "supply_area_m2": "50.0519",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "51",
+          "house_type": "51",
+          "exclusive_area_m2": "51.93",
+          "supply_area_m2": "76.7491",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36",
+          "house_type": "36",
+          "exclusive_area_m2": "36.55",
+          "supply_area_m2": "54.0728",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "69.3848",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36",
+          "house_type": "36",
+          "exclusive_area_m2": "36.71",
+          "supply_area_m2": "55.7961",
+          "units_total": 100,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.38",
+          "supply_area_m2": "69.8492",
+          "units_total": 100,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-391b54a304ab2e6",
@@ -26279,12 +27656,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-25",
+      "end": "2026-11-26",
+      "winner": "2027-03-25",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "전남광주통합특별시 장성군 장성읍 문화로 21-34(영천휴먼시아)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021071&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021071",
       "notice_deadline": "2026-11-26",
@@ -26294,7 +27671,66 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "36",
+          "house_type": "36",
+          "exclusive_area_m2": "36.16",
+          "supply_area_m2": "53.7489",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.61",
+          "supply_area_m2": "68.8158",
+          "units_total": 7,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "27형",
+          "house_type": "27형",
+          "exclusive_area_m2": "27.38",
+          "supply_area_m2": "40.997",
+          "units_total": 7,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "37형",
+          "house_type": "37형",
+          "exclusive_area_m2": "37.43",
+          "supply_area_m2": "55.5912",
+          "units_total": 7,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-8bac4d6aa50b07f",
@@ -26318,7 +27754,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-e2f804c6a78c25c",
@@ -26367,7 +27804,178 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "29",
+          "house_type": "29",
+          "exclusive_area_m2": "29.91",
+          "supply_area_m2": "47.1391",
+          "units_total": 100,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59(A)",
+          "house_type": "59(A)",
+          "exclusive_area_m2": "59.48",
+          "supply_area_m2": "72.486",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59(B)",
+          "house_type": "59(B)",
+          "exclusive_area_m2": "59.501",
+          "supply_area_m2": "72.511",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "28형",
+          "house_type": "28형",
+          "exclusive_area_m2": "28.71",
+          "supply_area_m2": "39.35",
+          "units_total": 10,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59",
+          "house_type": "59",
+          "exclusive_area_m2": "59.55",
+          "supply_area_m2": "74.9295",
+          "units_total": 5,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "25",
+          "house_type": "25",
+          "exclusive_area_m2": "25.74",
+          "supply_area_m2": "33.2917",
+          "units_total": 15,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "38",
+          "house_type": "38",
+          "exclusive_area_m2": "38.88",
+          "supply_area_m2": "50.2868",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "30",
+          "house_type": "30",
+          "exclusive_area_m2": "30.49",
+          "supply_area_m2": "42.7994",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "31",
+          "house_type": "31",
+          "exclusive_area_m2": "31.167",
+          "supply_area_m2": "43.3065",
+          "units_total": 40,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39",
+          "house_type": "39",
+          "exclusive_area_m2": "39.2365",
+          "supply_area_m2": "54.5191",
+          "units_total": 40,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46형",
+          "house_type": "46형",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "68.8887",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39.72",
+          "house_type": "39.72",
+          "exclusive_area_m2": "39.72",
+          "supply_area_m2": "58.9277",
+          "units_total": 26,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-b6b1bf96aa7dba3",
@@ -26391,7 +27999,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "39A-3",
+          "house_type": "39A-3",
+          "exclusive_area_m2": "39.56",
+          "supply_area_m2": "58.2438",
+          "units_total": 20,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46A-3",
+          "house_type": "46A-3",
+          "exclusive_area_m2": "46.79",
+          "supply_area_m2": "68.8885",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-f1b9ce85d7d1b5c",
@@ -26400,12 +28039,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "winner": "2027-02-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "주공1단지아파트",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021007&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
       "notice_id": "2015122300021007",
       "notice_deadline": "2026-11-27",
@@ -26415,7 +28054,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "09"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "37.1300",
+          "house_type": "37.1300",
+          "exclusive_area_m2": "26.37",
+          "supply_area_m2": "36.54",
+          "units_total": 200,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-e4d6e19a747b3a7",
@@ -26439,7 +28095,80 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "29",
+          "house_type": "29",
+          "exclusive_area_m2": "29.39",
+          "supply_area_m2": "45.3629",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "29(주거약자)",
+          "house_type": "29(주거약자)",
+          "exclusive_area_m2": "29.39",
+          "supply_area_m2": "45.3629",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "37",
+          "house_type": "37",
+          "exclusive_area_m2": "37.28",
+          "supply_area_m2": "57.541",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.21",
+          "supply_area_m2": "71.3243",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46(주거약자)",
+          "house_type": "46(주거약자)",
+          "exclusive_area_m2": "46.21",
+          "supply_area_m2": "71.3243",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-db7965611694f44",
@@ -26463,7 +28192,178 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "29형",
+          "house_type": "29형",
+          "exclusive_area_m2": "29.99",
+          "supply_area_m2": "45.7097",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "36형",
+          "house_type": "36형",
+          "exclusive_area_m2": "36.84",
+          "supply_area_m2": "56.1502",
+          "units_total": 80,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46형",
+          "house_type": "46형",
+          "exclusive_area_m2": "46.76",
+          "supply_area_m2": "71.2699",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33",
+          "house_type": "33",
+          "exclusive_area_m2": "33.39",
+          "supply_area_m2": "47.7566",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39",
+          "house_type": "39",
+          "exclusive_area_m2": "39.57",
+          "supply_area_m2": "56.5956",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "67.0795",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "33㎡형",
+          "house_type": "33㎡형",
+          "exclusive_area_m2": "33.95",
+          "supply_area_m2": "49.3947",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "39㎡형",
+          "house_type": "39㎡형",
+          "exclusive_area_m2": "39.8",
+          "supply_area_m2": "57.9061",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46㎡형",
+          "house_type": "46㎡형",
+          "exclusive_area_m2": "46.99",
+          "supply_area_m2": "68.367",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46",
+          "house_type": "46",
+          "exclusive_area_m2": "46.9",
+          "supply_area_m2": "65.7327",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "51",
+          "house_type": "51",
+          "exclusive_area_m2": "51.93",
+          "supply_area_m2": "72.7825",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59",
+          "house_type": "59",
+          "exclusive_area_m2": "59.88",
+          "supply_area_m2": "83.9248",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-43f5a8677b9abc6",
@@ -26487,7 +28387,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "59.67",
+          "house_type": "59.67",
+          "exclusive_area_m2": "59.67",
+          "supply_area_m2": "94.11",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "59.89",
+          "house_type": "59.89",
+          "exclusive_area_m2": "59.8999",
+          "supply_area_m2": "86.3285",
+          "units_total": 50,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-ec26053804ab444",
@@ -26496,12 +28427,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-26",
+      "end": "2026-11-27",
+      "winner": "2027-03-17",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "충청남도 천안시 서북구 백석3로 70(백석동,주공그린빌11단지3차아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021019&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021019",
       "notice_deadline": "2026-11-27",
@@ -26511,7 +28442,24 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "59",
+          "house_type": "59",
+          "exclusive_area_m2": "59.64",
+          "supply_area_m2": "80.7355",
+          "units_total": 30,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-2eb5fcc9c1df96d",
@@ -26520,12 +28468,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "winner": "2027-03-25",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "충청남도 천안시 동남구 병천면 충절로 1638(신한아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021057&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021057",
       "notice_deadline": "2026-12-01",
@@ -26535,7 +28483,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-4b4b00a480a0972",
@@ -26559,7 +28508,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-eabb7c005c0d5b9",
@@ -26568,12 +28518,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "winner": "2027-03-26",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "충청북도 청주시 청원구 율중로7번길 77(율량동,청주율량2엘에이치9단지아파트)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021035&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021035",
       "notice_deadline": "2026-12-01",
@@ -26583,7 +28533,38 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "36㎡",
+          "house_type": "36㎡",
+          "exclusive_area_m2": "36.86",
+          "supply_area_m2": "53.8698",
+          "units_total": 90,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        },
+        {
+          "model_no": "46㎡",
+          "house_type": "46㎡",
+          "exclusive_area_m2": "46.66",
+          "supply_area_m2": "68.1922",
+          "units_total": 70,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": null,
+          "monthly_rent_krw": null,
+          "price_basis": "",
+          "lh_supply_table": "dsList01"
+        }
+      ]
     },
     {
       "id": "LH-67092e6ad49480b",
@@ -26661,12 +28642,12 @@
       "type": "임대",
       "subtype": "임대주택",
       "posted": "2026-11-16",
-      "start": "",
-      "end": "",
-      "winner": "",
+      "start": "2026-11-27",
+      "end": "2026-11-27",
+      "winner": "2027-03-04",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "경상북도 칠곡군 왜관읍 관문로1길 24(왜관휴먼시아4단지)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021087&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "notice_id": "2015122300021087",
       "notice_deadline": "2026-11-27",
@@ -26676,7 +28657,8 @@
         "spl_inf_tp_cd": "062",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "07"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-dd6e5e1065d18ec",
@@ -26690,7 +28672,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "(목동동,산내마을2단지센트럴리움)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061210",
       "notice_deadline": "2026-11-26",
@@ -26700,7 +28682,8 @@
         "spl_inf_tp_cd": "060",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST"
     },
     {
       "id": "LH-5076787585cee03",
@@ -26714,7 +28697,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "",
+      "address": "별하람마을 3단지 서희스타힐스NHF(와동동)",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "notice_id": "0000061212",
       "notice_deadline": "2026-11-26",
@@ -26724,7 +28707,66 @@
         "spl_inf_tp_cd": "060",
         "upp_ais_tp_cd": "06",
         "ais_tp_cd": "08"
-      }
+      },
+      "lh_detail_attempted_at": "2027-01-01 22:40 KST",
+      "models": [
+        {
+          "model_no": "59.0000A",
+          "house_type": "59.0000A",
+          "exclusive_area_m2": "59.97",
+          "supply_area_m2": "79.9208",
+          "units_total": 0,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": 52352000,
+          "monthly_rent_krw": 507330,
+          "price_basis": "",
+          "lh_supply_table": "dsList02"
+        },
+        {
+          "model_no": "74.0000A",
+          "house_type": "74.0000A",
+          "exclusive_area_m2": "74.9",
+          "supply_area_m2": "99.8178",
+          "units_total": 0,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": 74481000,
+          "monthly_rent_krw": 636860,
+          "price_basis": "",
+          "lh_supply_table": "dsList02"
+        },
+        {
+          "model_no": "80.0000A",
+          "house_type": "80.0000A",
+          "exclusive_area_m2": "80.65",
+          "supply_area_m2": "107.4807",
+          "units_total": 0,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": 84196000,
+          "monthly_rent_krw": 669250,
+          "price_basis": "",
+          "lh_supply_table": "dsList02"
+        },
+        {
+          "model_no": "84.0000A",
+          "house_type": "84.0000A",
+          "exclusive_area_m2": "84.69",
+          "supply_area_m2": "112.8647",
+          "units_total": 0,
+          "units_general": null,
+          "units_special": null,
+          "sale_price_krw": null,
+          "deposit_krw": 88514000,
+          "monthly_rent_krw": 701630,
+          "price_basis": "",
+          "lh_supply_table": "dsList02"
+        }
+      ]
     },
     {
       "id": "LH-1f8a361197be7be",
@@ -27684,7 +29726,7 @@
       "winner": "",
       "source": "LH 청약플러스",
       "source_tag": "lh:06",
-      "address": "(충북혁신도시센텀클래스)",
+      "address": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061214&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
       "notice_id": "0000061214",
       "notice_deadline": "2026-12-07",
@@ -34983,17 +37025,17 @@
     "lh_supply_and_detail": "LH 분양임대공고별 공급·상세",
     "lh_api_coverage": {
       "total_notices": 251,
-      "attempted": 52,
-      "skipped": 178,
+      "attempted": 56,
+      "skipped": 141,
       "stop_reason": "time_limit",
-      "archived_unchanged": 21,
+      "archived_unchanged": 54,
       "missing_identifiers": 0,
-      "any_api_success": 38,
-      "both_api_success": 27,
-      "with_sale_prices": 0,
-      "with_deposits": 2,
-      "with_monthly_rent": 2,
-      "with_subscription_dates": 33
+      "any_api_success": 48,
+      "both_api_success": 20,
+      "with_sale_prices": 3,
+      "with_deposits": 1,
+      "with_monthly_rent": 1,
+      "with_subscription_dates": 28
     }
   }
 }
